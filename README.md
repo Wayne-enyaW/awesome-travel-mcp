@@ -220,6 +220,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[FrontDesko](https://frontdesko.app/mcp)** (Official · Read-Only) `https://mcp.frontdesko.app/mcp` — Live availability on a demo hotel, OTA commission maths and search over hotel software guides. No bookings are made.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
