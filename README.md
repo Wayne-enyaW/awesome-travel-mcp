@@ -220,6 +220,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp)** (Community · Checkout Handoff) `https://tripshelf.pages.dev/mcp/all` — Free keyless remote MCP server with 7 tools for Korea and 21-country trip itineraries: times, costs, booking links (some affiliate) and duty-free rules.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
