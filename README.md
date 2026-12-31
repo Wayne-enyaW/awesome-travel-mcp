@@ -2,7 +2,7 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 166 (140 official, 8 first-party TravelKit, 18 community)
+- **Total Published Travel MCP Servers:** 169 (143 official, 8 first-party TravelKit, 18 community)
 - **Direct Booking Capability:** 25 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **13 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
@@ -50,11 +50,12 @@
 - **[One2Trip MCP](https://travelkit.dev/mcp/one2trip-mcp)** (Official · State Mutation) `https://mcp.one2trip.it/mcp` — Official One2Trip MCP server: an AI travel agent that plans trips from Italy with flights, hotels and car hire.
 - **[Turo Connector](https://travelkit.dev/mcp/turo-mcp)** (Official · Declared Non-Booking) — Official Turo connector for Claude that searches vehicles by location, dates and requirements; booking happens on Turo.
 
-### Destinations & Trip Planning (7)
+### Destinations & Trip Planning (8)
 
 - **[Aventuro MCP](https://travelkit.dev/mcp/aventuro-mcp)** (Official · Verified Read-Only) `https://mcp.aventuro.io/mcp` — Official read-only Aventuro MCP server to find sights, museums, parks and beaches and read a place's travel card.
 - **[Gingerguide MCP](https://travelkit.dev/mcp/gingerguide-mcp)** (Official · Verified Read-Only) `https://gingerguide.app/mcp` — Official read-only Gingerguide MCP server for sights, walking tours, day trips and itineraries in 275 European cities.
 - **[HolaMapas MCP](https://travelkit.dev/mcp/holamapas-mcp)** (Official · Verified Read-Only) `https://holamapas.com/mcp` — Official read-only HolaMapas MCP server for curated city places, walking routes and 1-7 day itineraries with Google Maps links.
+- **[Shelf Travel MCP Server](https://travelkit.dev/mcp/shelf-travel-mcp)** (Official · Checkout Handoff) `https://tripshelf.pages.dev/mcp/all` — Official keyless remote MCP server with 7 tools for Korea and 21-country day-by-day trip itineraries, duty-free/tax-refund rules and booking handoff links.
 - **[TourismMCP (PROJEKTIONISTEN)](https://travelkit.dev/mcp/projektionisten-tourism-mcp)** (Official · Declared Non-Booking) `https://ai.projektionisten.eu/tmcp` — Official TourismMCP server for sights, events, opening hours and prices in Germany, plus weather and tides.
 - **[Tripadvisor Terra Developer MCP](https://travelkit.dev/mcp/tripadvisor-developer-mcp)** (Official · Unknown) `https://docs.terra.tripadvisor.com/mcp` — Hosted MCP server from Tripadvisor that lets AI coding tools query the Terra API documentation.
 - **[Tripomatic Trip Planner MCP](https://travelkit.dev/mcp/tripomatic-mcp)** (Official · State Mutation) `https://mcp.tripomatic.com/mcp` — Official hosted Tripomatic MCP server to search places, build day-by-day itineraries and edit a user's trips.
@@ -107,7 +108,7 @@
 - **[Transferise Airport Transfer MCP Server](https://travelkit.dev/mcp/transferise-mcp)** (Official · Direct Booking) `https://transferise.com/mcp` — Official keyless Streamable HTTP MCP server for private airport transfers (Türkiye & global): location search, live fixed quotes and direct booking.
 - **[Virail Multi-Modal Travel MCP Server](https://travelkit.dev/mcp/virail-mcp)** (Official · Checkout Handoff) `https://virail.ai/mcp` — Official keyless hosted MCP server for live trains, buses, flights, ferries, carpools, Italian rail delays and accommodation links.
 
-### Hotels, Lodging & PMS (23)
+### Hotels, Lodging & PMS (25)
 
 - **[Accor (ALL) MCP Connector](https://travelkit.dev/mcp/accor-all-mcp)** (Official · Declared Non-Booking) — Official native hotel search MCP connector from Accor (ALL – Accor Live Limitless) for AI assistants such as Claude and ChatGPT.
 - **[Apaleo MCP server](https://travelkit.dev/mcp/apaleo-mcp)** (Official · Unknown) `https://mcp.apaleo.com/mcp` — Hosted Apaleo MCP server exposing the Apaleo PMS API to AI assistants, with OAuth 2.0 and role-based access.
@@ -117,9 +118,11 @@
 - **[Engine Corporate Travel MCP](https://travelkit.dev/mcp/engine-mcp)** (Official · Book + Pay) `https://mcp.engine.com/mcp` — Official hosted Engine MCP server for policy-compliant corporate hotel and business trip search and booking.
 - **[Etstur Hotel Search MCP](https://travelkit.dev/mcp/etstur-mcp)** (Official · Verified Read-Only) `https://mcp.etstur.com/mcp` — Official keyless, read-only Etstur MCP server for searching hotels, resolving hotel names, filtering facilities and comparing verified hotel details.
 - **[Expedia Travel Recommendations MCP Server](https://travelkit.dev/mcp/expedia-group-travel-recommendations-mcp)** (Official · Unknown) — MCP server from Expedia Group's GitHub org exposing Expedia travel recommendations for hotels, flights, activities and cars.
+- **[FrontDesko MCP Server](https://travelkit.dev/mcp/frontdesko-mcp)** (Official · Verified Read-Only) `https://mcp.frontdesko.app/mcp` — Official keyless read-only hotel PMS MCP server: live demo-hotel room availability, OTA commission savings math, PMS comparisons and hotel software guides.
 - **[Gondola Travel & Loyalty MCP](https://travelkit.dev/mcp/gondola-mcp)** (Official · Book + Pay) `https://mcp.gondola.ai/mcp` — Official hosted Gondola MCP server comparing cash prices and points redemptions across hotels, flights and cars.
 - **[Gotatil Villa Rental MCP Server](https://travelkit.dev/mcp/gotatil-mcp)** (Official · Checkout Handoff) `https://www.gotatil.com/mcp` — Official keyless read-only MCP server for Turkish holiday villas (Kalkan, Kaş, Fethiye, Bodrum, Sapanca): search, TRY pricing and pre-filled booking links.
 - **[Guesty MCP Server (Beta)](https://travelkit.dev/mcp/guesty-mcp)** (Official · Declared Non-Booking) `https://mcp.guesty.com/v1` — Official read-only beta MCP server for Guesty short-term rental PMS listings, reservations and property operations.
+- **[HemmaBo MCP Server](https://travelkit.dev/mcp/hemmabo-mcp)** (Official · Checkout Handoff) `https://www.hemmabo.com/mcp` — Official keyless remote MCP server for independent vacation rentals: search stays, check dates and verify Ed25519-signed VRP offers for direct host booking.
 - **[Hospitable MCP Server](https://travelkit.dev/mcp/hospitable-mcp)** (Official · Unknown) `https://mcp.hospitable.com/mcp` — Official short-term rental PMS MCP server exposing 50+ tools for properties, calendars, pricing and guest messaging.
 - **[Lodgify PMS MCP Server](https://travelkit.dev/mcp/lodgify-mcp)** (Official · Declared Non-Booking) — Official read-only Lodgify MCP integration for vacation rental hosts to query bookings, rates, availability and messages.
 - **[Metasearch MCP](https://travelkit.dev/mcp/metasearch-dev-mcp)** (Official · Verified Read-Only) `https://mcp.metasearch.dev/mcp` — Hosted MCP server from Metasearch.dev that detects, normalizes and validates hotel feeds (Google Hotel Center, Wego, trivago, Meta) and audits AI readiness.
@@ -220,8 +223,6 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
-- **[Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp)** (Community · Checkout Handoff) `https://tripshelf.pages.dev/mcp/all` — Free keyless remote MCP server with 7 tools for Korea and 21-country trip itineraries: times, costs, booking links (some affiliate) and duty-free rules.
-- **[FrontDesko](https://frontdesko.app/mcp)** (Official · Read-Only) `https://mcp.frontdesko.app/mcp` — Live availability on a demo hotel, OTA commission maths and search over hotel software guides. No bookings are made.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
