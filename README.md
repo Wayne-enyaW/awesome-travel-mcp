@@ -223,6 +223,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[HaoToo Trip Planner](https://howtoplanatrip.app/mcp)** (Official · Checkout Handoff) `https://howtoplanatrip.app/api/mcp` — OAuth Streamable HTTP MCP for map-verified itineraries (including Mainland China local maps), daily route optimization, hotel search/handoff, and PDF exports.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
